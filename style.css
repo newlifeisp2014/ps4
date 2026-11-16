@@ -97,16 +97,6 @@ a {
     border-radius: 12px;
 }
 
-#crypto {
-    display: none;
-    max-width: 520px;
-    margin: 20px auto;
-    padding: 20px;
-    background: rgba(10, 15, 30, 0.85);
-    border-radius: 12px;
-    border: 1px solid rgba(0, 174, 255, 0.35);
-}
-
 #tools {
     display: none;
 }

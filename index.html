@@ -35,17 +35,6 @@ if (histlength > 2) {
     <a href="900v3/index.html"><button id="btn-900v3" class="btn" onmouseover="msgs.innerHTML='نظام 9.00 الإصدار v3.0'" onmouseout="resetMsg()"> 9.00 FW v3.0 </button></a>
     <br>
     <button class="btn" onmouseover="msgs.innerHTML='استعادة دليل المستخدم بدون استخدام DNS'" onmouseout="resetMsg()" onclick="location.replace('restore/index.html')"> Restore Host </button>
-    <br>
-    <button class="btn btn-onln" onmouseover="msgs.innerHTML='اضغط هنا لمتابعة صفحاتي والتواصل'" onmouseout="resetMsg()" onclick="donations()" style="margin-top: 24px; margin-bottom: 10px; width: 420px; max-width: 95%;"> اضغط هنا لمتابعه صفحاتي على مواقع التواصل الاجتماعي </button>
-</div>
-
-<div id="crypto">
-    <h1 style="font-size: 18px; color: #ffdd57;">NEWLIFE ELECTRONICS</h1>
-    <img src="btc.jpg" width="150" height="150" alt="BTC">
-    <br><br>
-    <img src="eth.jpg" width="150" height="150" alt="ETH">
-    <br><br>
-    <button class="btn" onclick="load_menu()"> رجوع للقائمة </button>
 </div>
 
 <script>
@@ -56,16 +45,6 @@ function resetMsg() {
     if (msgsEl) {
         msgsEl.innerHTML = defaultMsg;
     }
-}
-
-function donations() {
-    document.getElementById("crypto").style.display = "block";
-    document.getElementById("menu").style.display = "none";
-}
-
-function load_menu() {
-    document.getElementById("menu").style.display = "block";
-    document.getElementById("crypto").style.display = "none";
 }
 
 function detectPS4Firmware() {
