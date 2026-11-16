@@ -1,29 +1,112 @@
 <!DOCTYPE html>
-<html><head>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
 <title>NEWLIFE ELECTRONICS</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <script>
-var histlength=history.length;history.go(-histlength 2);
+var histlength = history.length;
+if (histlength > 2) {
+    history.go(-histlength + 2);
+}
 </script>
-<h1 id=msgs>NEWLIFE ELECTRONICS</h1>
 
-<br>
-<div id=menu>
-<h1 style="font-size: 18px;color: yellow;">اختر نظام جهازك</h1>
-<button class="btn btn-multi" onmouseover="msgs.innerHTML='PS4 GoldHEN Host for 5.05 and 7.00 to 14.00 FW - (Auto Exploit Selection)'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'" onclick="location.replace('g2all/index.html')"> من 5 الى 14 </button>
-<button class="btn" onmouseover="msgs.innerHTML='PS4 5.05 FW Host v2.5'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'" onclick="location.replace('505/index.html')"> نظام 5.05 الإصدار v2.5 </button>
-<a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW GoldHEN Host'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'"> GoldHEN لنظام 6.72 </button></a>
-<a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW Host v3.0'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'"> نظام 6.72 الإصدار v3.0 </button></a>
-<br>
-<a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW GoldHEN Host - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'"> GoldHEN لنظام 9.00 </button></a>
-<a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW Host v3.0 - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'"> نظام 9.00 الإصدار | تلقائي </button></a>
-<br>
-<button class="btn" onmouseover="msgs.innerHTML='Restore a Host to User&#8217;s Guide without using DNS'" onmouseout="msgs.innerHTML='NEWLIFE ELECTRONICS'" onclick="location.replace('restore/index.html')"> استعادة المضيف </button>
-<br>
-
+<div class="brand-container">
+    <h1 class="brand-title">NEWLIFE ELECTRONICS</h1>
 </div>
 
+<div id="fw-detector" class="fw-detector-box">
+    جاري التعرف التلقائي على إصدار جهاز PlayStation 4...
+</div>
+
+<h1 id="msgs">NEWLIFE ELECTRONICS</h1>
+
+<div id="menu">
+    <h1 style="font-size: 19px; color: #ffdd57; margin-top: 4px;">اختر نظام الجهاز</h1>
+
+    <button id="btn-all" class="btn btn-multi" onmouseover="msgs.innerHTML='من الإصدار 5.05 و 7.00 إلى 14.02 (التعرف التلقائي على الإصدار)'" onmouseout="resetMsg()" onclick="location.replace('g2all/index.html')"> من 5 الى 14.02 </button>
+    <button id="btn-505" class="btn" onmouseover="msgs.innerHTML='نظام 5.05 الإصدار v2.5'" onmouseout="resetMsg()" onclick="location.replace('505/index.html')"> 5.05 FW v2.5 </button>
+    <a href="672goldhen/index.html"><button id="btn-672gh" class="btn" onmouseover="msgs.innerHTML='نظام 6.72 - النسخة الأساسية'" onmouseout="resetMsg()"> 6.72 FW GoldHEN </button></a>
+    <a href="672/index.html"><button id="btn-672v3" class="btn" onmouseover="msgs.innerHTML='نظام 6.72 الإصدار v3.0'" onmouseout="resetMsg()"> 6.72 FW v3.0 </button></a>
+    <br>
+    <a href="900goldhen/index.html"><button id="btn-900gh" class="btn" onmouseover="msgs.innerHTML='نظام 9.00 - النسخة الأساسية'" onmouseout="resetMsg()"> 9.00 FW GoldHEN </button></a>
+    <a href="900v3/index.html"><button id="btn-900v3" class="btn" onmouseover="msgs.innerHTML='نظام 9.00 الإصدار v3.0'" onmouseout="resetMsg()"> 9.00 FW v3.0 </button></a>
+    <br>
+    <button class="btn" onmouseover="msgs.innerHTML='استعادة دليل المستخدم بدون استخدام DNS'" onmouseout="resetMsg()" onclick="location.replace('restore/index.html')"> Restore Host </button>
+    <br>
+    <button class="btn btn-onln" onmouseover="msgs.innerHTML='اضغط هنا لمتابعة صفحاتي والتواصل'" onmouseout="resetMsg()" onclick="donations()" style="margin-top: 24px; margin-bottom: 10px; width: 420px; max-width: 95%;"> اضغط هنا لمتابعه صفحاتي على مواقع التواصل الاجتماعي </button>
+</div>
+
+<div id="crypto">
+    <h1 style="font-size: 18px; color: #ffdd57;">NEWLIFE ELECTRONICS</h1>
+    <img src="btc.jpg" width="150" height="150" alt="BTC">
+    <br><br>
+    <img src="eth.jpg" width="150" height="150" alt="ETH">
+    <br><br>
+    <button class="btn" onclick="load_menu()"> رجوع للقائمة </button>
+</div>
+
+<script>
+var defaultMsg = "NEWLIFE ELECTRONICS";
+
+function resetMsg() {
+    var msgsEl = document.getElementById("msgs");
+    if (msgsEl) {
+        msgsEl.innerHTML = defaultMsg;
+    }
+}
+
+function donations() {
+    document.getElementById("crypto").style.display = "block";
+    document.getElementById("menu").style.display = "none";
+}
+
+function load_menu() {
+    document.getElementById("menu").style.display = "block";
+    document.getElementById("crypto").style.display = "none";
+}
+
+function detectPS4Firmware() {
+    var ua = navigator.userAgent || "";
+    var match = ua.match(/PlayStation 4[\/ ]([\d.]+)/i);
+    var detectorBox = document.getElementById("fw-detector");
+    if (!detectorBox) return;
+
+    if (match && match[1]) {
+        var fwVersion = match[1];
+        var fwNum = parseFloat(fwVersion);
+        detectorBox.className = "fw-detector-box fw-badge-detected";
+        detectorBox.innerHTML = "تم التعرف تلقائياً على جهاز PlayStation 4 — إصدار النظام: <span style='color:#ffffff;text-decoration:underline;'>" + fwVersion + "</span>";
+        defaultMsg = "تم اكتشاف إصدار النظام تلقائياً: " + fwVersion;
+        resetMsg();
+
+        if (fwNum === 5.05 || fwNum === 5.07) {
+            var b505 = document.getElementById("btn-505");
+            if (b505) b505.className += " btn-recommended";
+        } else if (fwNum === 6.72) {
+            var b672 = document.getElementById("btn-672gh");
+            if (b672) b672.className += " btn-recommended";
+        } else if (fwNum === 9.00) {
+            var b900 = document.getElementById("btn-900gh");
+            if (b900) b900.className += " btn-recommended";
+        }
+
+        if (fwNum === 5.05 || fwNum === 5.07 || (fwNum >= 7.00 && fwNum <= 14.02)) {
+            var bAll = document.getElementById("btn-all");
+            if (bAll) bAll.className += " btn-recommended";
+        }
+    } else {
+        detectorBox.innerHTML = "التعرف التلقائي مفعّل — افتح الصفحة من متصفح PlayStation 4 لعرض إصدار النظام تلقائياً";
+    }
+}
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", detectPS4Firmware);
+} else {
+    detectPS4Firmware();
+}
+</script>
 </body>
 </html>
