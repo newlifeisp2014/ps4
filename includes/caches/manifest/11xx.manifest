@@ -1,6 +1,6 @@
 CACHE MANIFEST
 # v4
-# Generated on 2026-12-02
+# Generated on 2026-12-02-r2
 
 CACHE:
 ../../../
@@ -9,6 +9,8 @@ CACHE:
 ../../../includes/assets/icons/cat-paw-btns.svg
 ../../../includes/assets/icons/cat-paw.svg
 ../../../includes/assets/icons/favicon.ico
+../../../includes/assets/icons/newlife-electronics-emblem.png
+../../../includes/assets/icons/newlife-electronics-logo.png
 ../../../includes/assets/icons/peeking-cat.svg
 ../../../includes/assets/icons/webkitty.svg
 ../../../includes/assets/icons/cat-face.svg

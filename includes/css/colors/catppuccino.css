@@ -245,3 +245,28 @@ input[type="checkbox"]:checked {
 ::-webkit-scrollbar-track {
     background: #1f1714 !important;
 }
+
+/* NEWLIFE ELECTRONICS Catppuccino Compatibility */
+#nl-brand-banner,
+#nl-exploit-bar {
+    background-color: #3d312a !important;
+    border: 1px solid #f2a65a !important;
+    color: #f5e6d3 !important;
+}
+
+.nl-brand-title {
+    color: #f5e6d3 !important;
+}
+
+.nl-brand-sub {
+    color: #f2a65a !important;
+}
+
+.nl-about-header {
+    padding-right: 64px;
+}
+
+html[dir="rtl"] .nl-about-header {
+    padding-right: 0;
+    padding-left: 64px;
+}

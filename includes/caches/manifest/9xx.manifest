@@ -1,6 +1,6 @@
 CACHE MANIFEST
 # v2.6
-# Generated on 2026-12-02
+# Generated on 2026-12-02-r2
 
 CACHE:
 ../../../
@@ -33,6 +33,8 @@ CACHE:
 ../../../includes/js/languages/pt-br.js
 ../../../includes/assets/icons/webkitty.svg
 ../../../includes/assets/icons/favicon.ico
+../../../includes/assets/icons/newlife-electronics-emblem.png
+../../../includes/assets/icons/newlife-electronics-logo.png
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin
 ../../../includes/payloads/Bins/np-fake-signin-ps4.elf

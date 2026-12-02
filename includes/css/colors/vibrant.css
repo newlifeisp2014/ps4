@@ -269,3 +269,14 @@ button {
     background-color: transparent;
     border: none;
 }
+
+/* NEWLIFE ELECTRONICS Vibrant Compatibility */
+#nl-brand-banner,
+#nl-exploit-bar {
+    background-color: #231540 !important;
+    border: 1px solid rgba(167, 139, 250, 0.45) !important;
+}
+
+.nl-brand-sub {
+    color: #a78bfa !important;
+}
