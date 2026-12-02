@@ -89,4 +89,6 @@ window.lang = {
   "jailbreakSuccess": "تم التعديل بنجاح!",
   "alreadyJailbroken": "تم التعديل مسبقاً ...",
   "reloadAfterJbText": "إعادة تحميل الصفحة بعد عملية التعديل",
+  "httpsBinLoaderFallback": "متصفح PS4 يمنع الاتصال بسيرفر GoldHEN BinLoader (http://127.0.0.1:9090) لأن الصفحة مفتوحة عبر HTTPS (GitHub Pages) حتى وإن كان السيرفر شغالاً.\n\nهل تريد محاولة حقن هذه الحمولة مباشرة عبر الثغرة بدلاً من المنفذ 9090؟\n(لتشغيل BinLoader عبر المنفذ 9090، افتح الاستضافة عبر HTTP محلي مثل سيرفر الكمبيوتر أو PS4-Websrv).",
+  "httpsBinLoaderBlocked": "متصفح PS4 يمنع الاتصال بسيرفر GoldHEN BinLoader (http://127.0.0.1:9090) لأن الصفحة مفتوحة عبر HTTPS (GitHub Pages) حتى وإن كان السيرفر شغالاً.\n\nلتشغيل بايلودات الهوم برو عبر المنفذ 9090، استضف الموقع أو افتحه عبر رابط HTTP محلي (مثل سيرفر الكمبيوتر أو PS4-Websrv).",
 }
