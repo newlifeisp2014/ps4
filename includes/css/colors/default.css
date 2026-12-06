@@ -1,10 +1,132 @@
 #ps-logo {
-    fill: #3b82f6 !important;
+    fill: #22d3ee !important;
 }
 
+#ps-logo-container {
+    background: -webkit-linear-gradient(135deg, rgba(6, 182, 212, 0.16), rgba(37, 99, 235, 0.2));
+    background: linear-gradient(135deg, rgba(6, 182, 212, 0.16), rgba(37, 99, 235, 0.2));
+    border: 2px solid rgba(34, 211, 238, 0.55);
+    box-shadow: 0 0 32px rgba(6, 182, 212, 0.28), inset 0 0 18px rgba(34, 211, 238, 0.12);
+}
+
+#ps-logo-container:hover {
+    border-color: #22d3ee;
+    box-shadow: 0 0 44px rgba(34, 211, 238, 0.45), inset 0 0 24px rgba(34, 211, 238, 0.2);
+}
+
+body {
+    background-color: #050a14;
+    background-image:
+        radial-gradient(circle at 50% 0%, rgba(6, 182, 212, 0.2) 0%, transparent 52%),
+        linear-gradient(rgba(34, 211, 238, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
+    background-size: 100% 100%, 38px 38px, 38px 38px;
+}
+
+#initial-screen header,
+.exploit-brand-bar {
+    background-color: rgba(11, 21, 40, 0.92);
+    border: 1px solid rgba(34, 211, 238, 0.26);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}
 
 #initial-screen.compact{
-    background-color: #1f2937 !important;
+    background-color: #0b1528 !important;
+    border: 1px solid rgba(34, 211, 238, 0.3);
+    border-radius: 14px;
+}
+
+.hero-console-deck {
+    background-color: rgba(11, 21, 40, 0.9);
+    border: 1px solid rgba(34, 211, 238, 0.28);
+    border-top: 3px solid #06b6d4;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 38px rgba(6, 182, 212, 0.12);
+}
+
+.hero-kicker,
+.exploit-brand-pill {
+    color: #22d3ee;
+    background-color: rgba(6, 182, 212, 0.12);
+    border: 1px solid rgba(34, 211, 238, 0.3);
+}
+
+.launch-core-brand {
+    color: #f8fafc;
+}
+
+.launch-core-sub {
+    color: #22d3ee;
+}
+
+.brand-header-badge,
+.panel-brand-chip {
+    background-color: rgba(6, 182, 212, 0.12);
+    border: 1px solid rgba(34, 211, 238, 0.34);
+    color: #e0f2fe;
+}
+
+.brand-header-sub {
+    color: #22d3ee;
+}
+
+.brand-banner-card,
+.about-brand-banner {
+    background-color: #081120;
+    border: 1px solid rgba(34, 211, 238, 0.35);
+    box-shadow: 0 0 32px rgba(6, 182, 212, 0.18);
+}
+
+.status-pill {
+    background-color: rgba(8, 17, 32, 0.85);
+    border: 1px solid rgba(34, 211, 238, 0.24);
+}
+
+#choosejb-initial {
+    background-color: rgba(8, 17, 32, 0.85) !important;
+    border: 1px solid rgba(34, 211, 238, 0.22);
+}
+
+#exploit-status-panel,
+#payloadsSection,
+#about-popup,
+#settings-popup,
+#theme-popup,
+#choose-fanThreshold {
+    border: 1px solid rgba(34, 211, 238, 0.24);
+    border-top: 3px solid #06b6d4;
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55);
+}
+
+#DebugConsole {
+    background-color: #040812 !important;
+    border: 1px solid rgba(34, 211, 238, 0.22);
+}
+
+.payload-card .bg-gray-800 {
+    border-color: rgba(34, 211, 238, 0.2);
+    border-left: 3px solid #06b6d4;
+}
+
+html[dir="rtl"] .payload-card .bg-gray-800 {
+    border-left: 1px solid rgba(34, 211, 238, 0.2);
+    border-right: 3px solid #06b6d4;
+}
+
+.payload-card:hover .bg-gray-800 {
+    border-color: rgba(34, 211, 238, 0.65);
+    box-shadow: 0 0 18px rgba(6, 182, 212, 0.16);
+}
+
+.scroll-cue-btn {
+    background-color: #0b1528;
+    border: 1px solid rgba(34, 211, 238, 0.35);
+    color: #22d3ee !important;
+    box-shadow: 0 0 18px rgba(6, 182, 212, 0.2);
+}
+
+.scroll-cue-btn:hover {
+    background-color: #13233e;
+    border-color: #22d3ee;
 }
 
 input[type="radio"]:checked {
@@ -60,19 +182,19 @@ input[type="radio"]:checked {
 
 /* Background Colors */
 .bg-gray-900 {
-    background-color: #111827;
+    background-color: transparent;
 }
 
 .bg-gray-800 {
-    background-color: #1f2937;
+    background-color: #0b1528;
 }
 
 .bg-gray-700 {
-    background-color: #374151;
+    background-color: #162440;
 }
 
 .bg-gray-700\/60 {
-    background-color: rgba(55, 65, 81, 0.6);
+    background-color: rgba(22, 36, 64, 0.72);
 }
 
 /* 60% opacity */
@@ -100,7 +222,9 @@ input[type="radio"]:checked {
 }
 /* 20% opacity */
 .bg-blue-600 {
-    background-color: #2563eb;
+    background-color: #0284c7;
+    background-image: -webkit-linear-gradient(135deg, #0284c7, #2563eb);
+    background-image: linear-gradient(135deg, #0284c7, #2563eb);
 }
 
 .bg-red-600 {
@@ -199,7 +323,7 @@ input[type="radio"]:checked {
 
 /* Hover States */
 .hover\:bg-gray-700:hover {
-    background-color: #374151;
+    background-color: #162440;
 }
 
 .hover\:text-white:hover {
@@ -211,7 +335,9 @@ input[type="radio"]:checked {
 }
 
 .hover\:bg-blue-700:hover {
-    background-color: #1d4ed8;
+    background-color: #0369a1;
+    background-image: -webkit-linear-gradient(135deg, #0369a1, #1d4ed8);
+    background-image: linear-gradient(135deg, #0369a1, #1d4ed8);
 }
 
 .hover\:text-gray-600:hover {
@@ -268,46 +394,4 @@ input[type="radio"]:checked {
     color: #4b5563;
     border-color: #d1d5db;
     /* Approximation for gray-300 */
-}
-
-/* NEWLIFE ELECTRONICS Tech Blue/Cyan Theme Enhancements */
-body,
-.bg-gray-900 {
-    background-color: #060a14;
-    background-image:
-        radial-gradient(ellipse 70% 55% at 50% 18%, rgba(56, 189, 248, 0.14) 0%, rgba(59, 130, 246, 0.07) 42%, transparent 72%),
-        linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
-    background-size: 100% 100%, 42px 42px, 42px 42px;
-}
-
-#nl-brand-banner,
-#nl-exploit-bar {
-    background: linear-gradient(135deg, rgba(15, 25, 48, 0.92) 0%, rgba(10, 18, 36, 0.96) 100%) !important;
-    border: 1px solid rgba(56, 189, 248, 0.36) !important;
-    box-shadow: 0 0 28px rgba(56, 189, 248, 0.12), 0 10px 28px rgba(0, 0, 0, 0.45);
-}
-
-#ps-logo-container {
-    background: radial-gradient(circle, rgba(30, 58, 138, 0.38) 0%, rgba(15, 23, 42, 0.88) 72%) !important;
-    border: 2px solid rgba(56, 189, 248, 0.45);
-    box-shadow: 0 0 36px rgba(59, 130, 246, 0.3), inset 0 0 18px rgba(56, 189, 248, 0.14);
-}
-
-#choosejb-initial,
-#exploit-status-panel,
-#payloadsSection {
-    background: linear-gradient(160deg, rgba(17, 26, 46, 0.9) 0%, rgba(11, 18, 34, 0.94) 100%) !important;
-    border: 1px solid rgba(56, 189, 248, 0.24);
-    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-}
-
-#DebugConsole {
-    background-color: rgba(4, 8, 18, 0.85) !important;
-    border: 1px solid rgba(56, 189, 248, 0.18);
-}
-
-#exploitRun {
-    background: linear-gradient(90deg, #2563eb 0%, #0ea5e9 100%);
-    box-shadow: 0 0 20px rgba(56, 189, 248, 0.32);
 }

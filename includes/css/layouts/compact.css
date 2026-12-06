@@ -1115,7 +1115,9 @@ button {
 }
 
 #listfw p {
-    padding: 1px 5px;
+    padding: 4px 6px;
+    margin: 3px;
+    border-radius: 8px;
 }
 
 #default-tab {
@@ -1128,12 +1130,159 @@ button {
 }
 
 #initial-screen header {
-    gap: 5px;
+    gap: 8px;
     position: initial !important;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 12px;
+}
+
+#initial-screen header > * {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
 }
 
 #initial-screen header div {
     display: flex;
+    align-items: center;
+}
+
+.header-actions-group {
+    gap: 6px;
+}
+
+.brand-header-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 9999px;
+}
+
+.brand-header-icon {
+    width: 22px;
+    height: 22px;
+    border-radius: 5px;
+    margin: 0 7px 0 0 !important;
+    display: block;
+}
+
+html[dir="rtl"] .brand-header-icon {
+    margin: 0 0 0 7px !important;
+}
+
+.brand-header-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.brand-header-title {
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+}
+
+.brand-header-sub {
+    display: none;
+}
+
+.hero-console-deck {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 12px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: auto !important;
+    max-width: none !important;
+}
+
+#exploit-brand-bar,
+.hero-kicker,
+.launch-core-meta {
+    display: none !important;
+}
+
+.payloads-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.payloads-title-row #payloads-section-title {
+    margin-bottom: 0 !important;
+}
+
+.panel-brand-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.panel-brand-chip img {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    margin: 0 6px 0 0 !important;
+    display: block;
+}
+
+html[dir="rtl"] .panel-brand-chip img {
+    margin: 0 0 0 6px !important;
+}
+
+.about-brand-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+}
+
+.about-brand-banner img {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+}
+
+.status-pill {
+    padding: 4px 12px;
+    border-radius: 10px;
+}
+
+#exploit-status-panel,
+#payloadsSection,
+#about-popup,
+#settings-popup,
+#theme-popup,
+#choose-fanThreshold {
+    border-radius: 16px;
+}
+
+#about-popup,
+#settings-popup,
+#theme-popup {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+@media (max-width: 900px) {
+    .brand-header-text,
+    .panel-brand-chip {
+        display: none;
+    }
 }
 
 #header2 button{
@@ -1186,8 +1335,9 @@ html, body {
     margin-bottom: 8px !important;
 }
 
-#initial-screen #pslogo{
-    display: none;
+#initial-screen #pslogo,
+#initial-screen #brand-banner-card{
+    display: none !important;
 }
 
 /* Hide clutter elements that break a unified page concept */
@@ -1302,74 +1452,4 @@ html[dir="rtl"] #autoJbTimer {
 #exploitRun svg{
     width: 100%;
     text-align: center;
-}
-
-/* NEWLIFE ELECTRONICS Compact Brand Rules */
-#nl-exploit-bar {
-    display: none !important;
-}
-
-#nl-brand-banner {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding: 4px 12px;
-    border-radius: 10px;
-    background: rgba(15, 23, 42, 0.55);
-    border: 1px solid rgba(56, 189, 248, 0.3);
-    flex-shrink: 0;
-}
-
-.nl-brand-emblem {
-    width: 24px;
-    height: 27px;
-    object-fit: contain;
-    display: block;
-}
-
-.nl-brand-text {
-    display: flex;
-    flex-direction: row;
-    align-items: baseline;
-    gap: 6px;
-}
-
-.nl-brand-title {
-    font-size: 0.95rem;
-    font-weight: 800;
-    letter-spacing: 1.2px;
-    color: #ffffff;
-}
-
-.nl-brand-sub {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 1.8px;
-    color: #38bdf8;
-}
-
-.nl-about-header {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 10px;
-}
-
-.nl-about-emblem {
-    width: 36px;
-    height: 40px;
-    object-fit: contain;
-    display: block;
-    flex-shrink: 0;
-}
-
-.nl-about-header h2 {
-    font-size: 1.25rem;
-    line-height: 1.25;
-}
-
-@media (max-width: 960px) {
-    #nl-brand-banner {
-        display: none;
-    }
 }

@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v2.4
-# Generated on 2026-12-02-r3
+# v2.5
+# Generated on 2026-12-06
 
 CACHE:
 ../../../
@@ -85,8 +85,8 @@ CACHE:
 ../../../includes/assets/icons/peeking-cat.svg
 ../../../includes/assets/icons/cat-face.svg
 ../../../includes/assets/icons/favicon.ico
-../../../includes/assets/icons/newlife-electronics-emblem.png
-../../../includes/assets/icons/newlife-electronics-logo.png
+../../../includes/assets/icons/newlife-electronics.png
+../../../includes/assets/icons/newlife-icon.png
 ../../../src/cssfontface/workers.js
 ../../../src/cssfontface/lapse.js
 ../../../src/cssfontface/loader.js
@@ -98,6 +98,7 @@ CACHE:
 ../../../src/cssfontface/ps4/kernel.js
 ../../../src/cssfontface/ps4/userland.js
 ../../../src/wobkot/ps4/impl.js
+../../../src/wobkot/ps4/afterglow.js
 ../../../src/wobkot/kernel.js
 ../../../src/wobkot/lapse.js
 ../../../src/wobkot/main.js

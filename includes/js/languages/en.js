@@ -89,6 +89,4 @@ window.lang = {
     "jailbreakSuccess": "Jailbreak successful!",
     "alreadyJailbroken": "Already Jailbroken ...",
     "reloadAfterJbText": "Reload after a successful jailbreak",
-    "httpsBinLoaderFallback": "PS4 browser blocked connecting to GoldHEN BinLoader (http://127.0.0.1:9090) because this page is loaded over HTTPS (GitHub Pages), even if BinLoader is enabled.\n\nTry loading this payload directly via the exploit instead?\n(To use BinLoader on port 9090, open/host this site over HTTP such as a local server or PS4-Websrv.)",
-    "httpsBinLoaderBlocked": "PS4 browser blocked connecting to GoldHEN BinLoader (http://127.0.0.1:9090) because this page is loaded over HTTPS (GitHub Pages), even if BinLoader is enabled.\n\nTo use BinLoader on port 9090, open/host this site over HTTP (e.g., local PC server or PS4-Websrv).",
 }

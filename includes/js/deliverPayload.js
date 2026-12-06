@@ -196,7 +196,7 @@ function Loadpayloadlocal(PLfile, name, id, needsPayloadLoader, customPort) {
         }
         if (isFirmwareSupported(user.ps4Fw)) {
             if (!isHttps()) {
-                if (requiresPayloadServer(needsPayloadLoader, PLfile)) {
+                if (requiresPayloadServer(needsPayloadLoader)) {
                     return;
                 }
                 if (id == "jailbreak") {
@@ -303,7 +303,7 @@ function Loadpayloadlocal(PLfile, name, id, needsPayloadLoader, customPort) {
                 } else {
                     var errorMsg = window.lang.payloadLoaderSendFailed.replace("{payload}", name) + ps4Ip;
                     log(errorMsg, "red");
-                    if (requiresPayloadServer(needsPayloadLoader, PLfile)) {
+                    if (requiresPayloadServer(needsPayloadLoader)) {
                         return;
                     }
                     setTimeout(function () {
@@ -356,40 +356,16 @@ function payloadRouter(payload) {
         }
 
         Loadpayloadlocal(payload.src, payload.name, payload.id, payload.needsPayloadLoader);
-        // install both base and update for psvue (skip duplicate prompt on HTTPS)
-        if (payload.id == 'PSVue' && !isHttps()) {
-            var psvueUpdateSrc = payload.src.replace('base', '124');
-            Loadpayloadlocal(psvueUpdateSrc, payload.name, payload.id, payload.needsPayloadLoader);
+        // install both base and update for psvue
+        if (payload.id == 'PSVue') {
+            payload.src = payload.src.replace('base', '124');
+            Loadpayloadlocal(payload.src, payload.name, payload.id, payload.needsPayloadLoader);
         }
     }
 }
 
-function canFallbackLoadOnHttps() {
-    if (typeof user === "undefined" || typeof EXPLOIT_CHAINS === "undefined") return false;
-    var chain = user.exploitChain;
-    return chain === EXPLOIT_CHAINS.PSFREE_MODULAR ||
-        chain === EXPLOIT_CHAINS.PSFREE_BUNDLE ||
-        chain === EXPLOIT_CHAINS.BADHOIST ||
-        chain === EXPLOIT_CHAINS.RELAPSE ||
-        chain === EXPLOIT_CHAINS.WOBKOT_LAPSE;
-}
-
-function requiresPayloadServer(needsPayloadLoader, PLfile) {
+function requiresPayloadServer(needsPayloadLoader) {
     if (needsPayloadLoader) {
-        if (isHttps() && isPS4Console()) {
-            if (PLfile && isFirmwareSupported(user.ps4Fw) && canFallbackLoadOnHttps()) {
-                var fallbackMsg = (window.lang && window.lang.httpsBinLoaderFallback) ||
-                    "Your browser blocked connecting to GoldHEN BinLoader (http://127.0.0.1:9090) because this page is loaded over HTTPS.\n\nTry loading this payload directly via the exploit instead?\n(To use BinLoader port 9090 directly, host/open this site over HTTP such as a local server or PS4-Websrv.)";
-                if (confirm(fallbackMsg)) {
-                    Loadpayloadonline(PLfile);
-                }
-                return true;
-            }
-            var blockedMsg = (window.lang && window.lang.httpsBinLoaderBlocked) ||
-                "Your browser blocked connecting to GoldHEN BinLoader (http://127.0.0.1:9090) because this page is loaded over HTTPS (GitHub Pages), even when BinLoader is enabled.\n\nTo use BinLoader on port 9090, open/host this site over HTTP (e.g., local PC server or PS4-Websrv).";
-            alert(blockedMsg);
-            return true;
-        }
         alert(window.lang.binLoaderNotDetected + "\n\n" + window.lang.payloadRequiresPayloadLoader);
         return true;
     }

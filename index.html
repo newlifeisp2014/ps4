@@ -17,19 +17,24 @@
     <meta property="og:title" content="NEWLIFE ELECTRONICS">
     <meta property="og:description"
         content="NEWLIFE ELECTRONICS is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.70 - 14.02.">
-    <meta property="og:image" content="https://newlifeisp2014.github.io/ps4/includes/assets/icons/newlife-electronics-logo.png">
-    <meta property="og:url" content="https://newlifeisp2014.github.io/ps4/">
+    <meta property="og:image" content="./includes/assets/icons/newlife-electronics.png">
 
     <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="NEWLIFE ELECTRONICS">
     <meta name="twitter:description"
         content="NEWLIFE ELECTRONICS is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.70 - 14.02.">
-    <meta name="twitter:image" content="https://newlifeisp2014.github.io/ps4/includes/assets/icons/newlife-electronics-logo.png">
+    <meta name="twitter:image" content="./includes/assets/icons/newlife-electronics.png">
     <link rel="icon" href="./includes/assets/icons/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" id="main-stylesheet" href="">
     <link rel="stylesheet" id="color-stylesheet" href="">
     <script>
+        // One-time UI migration so previous cached theme/color settings reset to NEWLIFE ELECTRONICS defaults
+        if (!localStorage.getItem('newlife_ui_v1')) {
+            localStorage.setItem('theme', 'index');
+            localStorage.setItem('color', 'default');
+            localStorage.setItem('newlife_ui_v1', '1');
+        }
         // Prevent "Theme Flash" by applying the href before the body renders
         var savedTheme = localStorage.getItem('theme') || "index";
         var savedColor = localStorage.getItem('color') || "default";
@@ -44,6 +49,20 @@
             document.dir = "rtl";
         else
             document.dir = "ltr";
+
+        // redirect to http request
+        var goToHttps = localStorage.getItem("dontHTTPS") != "1";
+        var isThisPS4 = navigator.userAgent.indexOf("PlayStation 4") !== -1;
+        var isLocalServer = /^(127\.|192\.168\.|10\.|172\.(1[6-9]|2[0-9]|3[0-1])\.)/.test(window.location.hostname);
+        var isCurrentHTTPS = window.location.protocol === 'https:';
+        if (isThisPS4 && goToHttps && !isLocalServer && isCurrentHTTPS) {
+            if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
+                window.abortLoading = true;
+                window.location.href = window.location.href.replace(/^https:/i, 'http:');
+            } else {
+                localStorage.setItem("dontHTTPS", "1");
+            }
+        }
     </script>
 </head>
 
@@ -53,7 +72,14 @@
             opacity-100">
             <!-- Header Buttons -->
             <header class="absolute top-6 left-6 flex space-x-3 rtl:space-x-reverse z-10">
-                <div>
+                <div id="brand-header-badge" class="brand-header-badge">
+                    <img src="./includes/assets/icons/newlife-icon.png" alt="NEWLIFE ELECTRONICS" class="brand-header-icon">
+                    <div class="brand-header-text">
+                        <span class="brand-header-title">NEWLIFE ELECTRONICS</span>
+                        <span class="brand-header-sub">PS4 CONSOLE HUB</span>
+                    </div>
+                </div>
+                <div class="header-actions-group">
                     <button onclick="settingsPopup()"
                         class="settings-btn p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors text-white/80 hover:text-white"
                         title="Settings">
@@ -87,26 +113,24 @@
                                 d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.92 0 1.7-.71 1.7-1.63 0-.44-.17-.85-.45-1.16-.27-.3-.43-.71-.43-1.15 0-.92.75-1.66 1.67-1.66h2.24c2.8 0 5.07-2.27 5.07-5.07 0-5.25-4.38-9.33-9.7-9.33z" />
                         </svg>
                     </button>
+                    <button id="updateCache"
+                        class="p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors text-white/80 hover:text-white">
+                        Update Cache
+                    </button>
                 </div>
-                <button id="updateCache"
-                    class="p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors text-white/80 hover:text-white">
-                    Update Cache
-                </button>
             </header>
 
-            <!-- Store Brand Header -->
-            <div id="nl-brand-banner" dir="ltr">
-                <img src="./includes/assets/icons/newlife-electronics-emblem.png" alt="NEWLIFE ELECTRONICS Logo" class="nl-brand-emblem">
-                <div class="nl-brand-text">
-                    <span class="nl-brand-title">NEWLIFE</span>
-                    <span class="nl-brand-sub">ELECTRONICS</span>
+            <div id="hero-console-deck" class="hero-console-deck">
+                <!-- Brand Banner -->
+                <div id="brand-banner-card" class="brand-banner-card">
+                    <span class="hero-kicker">PS4 SYSTEM EXPLOIT &amp; PAYLOAD PLATFORM</span>
+                    <img src="./includes/assets/icons/newlife-electronics.png" alt="NEWLIFE ELECTRONICS" class="brand-banner-img">
                 </div>
-            </div>
 
-            <!-- PS Button -->
+                <!-- PS Button -->
             <button id="pslogo">
                 <div id="ps-logo-container"
-                    class="relative group cursor-pointer flex flex-col items-center justify-center p-8 rounded-full bg-white/5 hover:bg-white/10 transition-all duration-300 transform hover:scale-102">
+                    class="relative group cursor-pointer flex items-center justify-center p-8 rounded-full bg-white/5 hover:bg-white/10 transition-all duration-300 transform hover:scale-102">
                     <svg id="ps-logo" class="w-32 h-32 transition-all duration-500 ease-in-out" viewBox="0 0 32 32"
                         fill="#3B82F6" xmlns="http://www.w3.org/2000/svg">
                         <g id="SVGRepo_iconCarrier">
@@ -115,6 +139,10 @@
                             </path>
                         </g>
                     </svg>
+                    <div class="launch-core-meta">
+                        <span class="launch-core-brand">NEWLIFE ELECTRONICS</span>
+                        <span class="launch-core-sub">EXPLOIT LAUNCH CORE</span>
+                    </div>
                 </div>
             </button>
             <h3 class="text-white/70 text-lg mt-4" id="click-to-start-text"></h3>
@@ -124,12 +152,12 @@
                 Stop Auto Jailbreak
             </button>
 
-            <div class="compatibilityMessage">
+            <div class="compatibilityMessage status-pill">
                 <p id="PS4FW" class="text-white/70 text-lg mt-4">-</p>
                 <p id="exploitChainLabel" class="text-white/70 text-lg mb-4">-</p>
             </div>
             <a class="hidden secondHostBtn bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                href="https://newlifeisp2014.github.io/ps4/" style="text-decoration: none;">
+                href="./" style="text-decoration: none;">
                 <button
                     class="bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                     payloads using a PayLoader - External link</button>
@@ -160,27 +188,27 @@
                     </label>
                 </div>
             </div>
+            </div>
 
             <!-- Scroll Down Icon -->
-            <button id="scrollDown" class="absolute bottom-10 cursor-pointer"
-                onclick="ui.exploitScreen.scrollIntoView({block: 'end'});">
-                <svg xmlns="http://www.w3.org/2000/svg" width="30" fill="currentColor" viewBox="0 0 512 512">
+            <button id="scrollDown" class="absolute bottom-10 cursor-pointer scroll-cue-btn"
+                onclick="ui.exploitScreen.scrollIntoView({block: 'end'});" title="Payloads & Console">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="44" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 512 512">
                     <polyline points="112 184 256 328 400 184"></polyline>
                 </svg>
             </button>
         </section>
 
         <!-- Exploit section -->
-        <section id="exploit-main-screen" class="flex w-full bg-gray-900 text-white transition-opacity duration-700">
-            <div id="nl-exploit-bar" dir="ltr">
-                <div class="nl-exploit-bar-left">
-                    <img src="./includes/assets/icons/newlife-electronics-emblem.png" alt="NEWLIFE ELECTRONICS" class="nl-exploit-bar-emblem">
-                    <div class="nl-exploit-bar-titles">
-                        <span class="nl-brand-title">NEWLIFE</span>
-                        <span class="nl-brand-sub">ELECTRONICS</span>
-                    </div>
+        <section id="exploit-main-screen" class="flex flex-col w-full bg-gray-900 text-white transition-opacity duration-700">
+            <div id="exploit-brand-bar" class="exploit-brand-bar">
+                <div class="exploit-brand-left">
+                    <img src="./includes/assets/icons/newlife-electronics.png" alt="NEWLIFE ELECTRONICS" class="exploit-brand-banner">
                 </div>
-                <span class="nl-exploit-bar-tag">PS4 EXPLOIT HOST • v2.0</span>
+                <div class="exploit-brand-meta">
+                    <span class="exploit-brand-pill">NEWLIFE ELECTRONICS • EXPLOIT &amp; PAYLOAD CENTER</span>
+                </div>
             </div>
             <div id="exploitContainer" class="grid md:grid-cols-2">
                 <!-- Exploit console panel -->
@@ -236,11 +264,17 @@
 
                 <!-- Payloads section -->
                 <div id="payloadsSection" class="gap-4 bg-gray-800 p-6 rounded-lg flex flex-col h-full">
-                    <div class="flex justify-between">
+                    <div class="flex justify-between payloads-panel-header">
                         <div>
-                            <h2 class="text-xl font-semibold mb-4" id="payloads-section-title">
-                                Payloads
-                            </h2>
+                            <div class="payloads-title-row">
+                                <h2 class="text-xl font-semibold mb-4" id="payloads-section-title">
+                                    Payloads
+                                </h2>
+                                <span class="panel-brand-chip">
+                                    <img src="./includes/assets/icons/newlife-icon.png" alt="NEWLIFE ELECTRONICS">
+                                    <span>NEWLIFE ELECTRONICS</span>
+                                </span>
+                            </div>
                             <header class="flex space-x-3 rtl:space-x-reverse hidden" id="header2">
                                 <button onclick="settingsPopup()"
                                     class="settings-btn p-2 rounded-lg bg-gray-800 hover:bg-gray-700 transition-colors text-white/80 hover:text-white"
@@ -422,7 +456,7 @@
                     </div>
                     <a hidden
                         class="secondHostBtn w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
-                        href="https://newlifeisp2014.github.io/ps4/" style="text-decoration: none;">
+                        href="./" style="text-decoration: none;">
                         <button
                             class="w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center">Load
                             payloads using a payload loader - External link</button>
@@ -437,10 +471,10 @@
     <div class="fixed inset-0 bg-black/50 z-50 flex backdrop-blur-sm items-center justify-center p-4 hidden"
         id="about-popup-overlay">
         <div id="about-popup" class="bg-gray-800 p-6 rounded-lg shadow-xl w-full max-w-md">
-            <div class="nl-about-header">
-                <img src="./includes/assets/icons/newlife-electronics-emblem.png" alt="NEWLIFE ELECTRONICS" class="nl-about-emblem">
-                <h2 class="text-2xl font-bold">About NEWLIFE ELECTRONICS</h2>
+            <div class="about-brand-banner">
+                <img src="./includes/assets/icons/newlife-electronics.png" alt="NEWLIFE ELECTRONICS">
             </div>
+            <h2 class="text-2xl font-bold">About NEWLIFE ELECTRONICS</h2>
             <div class="space-y-2 text-white/80">
                 <p>Version: 2.0</p>
                 <p>A feature rich exploit host to jailbreak your PS4</p>
@@ -589,6 +623,10 @@
                     <label class="flex items-center text-white/80" id="wobkotLapseExp">
                         <input type="radio" name="exploitChain" value="10" onchange="exploitChain(this.value);">
                         <p id="wobkotLapse">Wobkot lapse</p>
+                    </label>
+                    <label class="flex items-center text-white/80" id="wobkotAfterglowExp">
+                        <input type="radio" name="exploitChain" value="11" onchange="exploitChain(this.value);">
+                        <p id="wobkotAfterglow">Wobkot Afterglow</p>
                     </label>
                 </div>
             </div>

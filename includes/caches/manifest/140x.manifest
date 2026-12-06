@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v4
-# Generated on 2026-12-02-r3
+# v5
+# Generated on 2026-12-06
 
 CACHE:
 ../../../
@@ -9,10 +9,9 @@ CACHE:
 ../../../includes/assets/icons/cat-paw-btns.svg
 ../../../includes/assets/icons/cat-paw.svg
 ../../../includes/assets/icons/favicon.ico
-../../../includes/assets/icons/newlife-electronics-emblem.png
-../../../includes/assets/icons/newlife-electronics-logo.png
 ../../../includes/assets/icons/peeking-cat.svg
-../../../includes/assets/icons/webkitty.svg
+../../../includes/assets/icons/newlife-electronics.png
+../../../includes/assets/icons/newlife-icon.png
 ../../../includes/assets/icons/cat-face.svg
 ../../../includes/css/colors/default.css
 ../../../includes/css/colors/vibrant.css
@@ -85,6 +84,14 @@ CACHE:
 ../../../includes/payloads/Linux/linux-4096mb.elf
 ../../../includes/payloads/Linux/linux-512mb.elf
 ../../../includes/payloads/Linux/linux-64mb.elf
+../../../src/wobkot/ps4/impl.js
+../../../src/wobkot/ps4/afterglow.js
+../../../src/wobkot/kernel.js
+../../../src/wobkot/main.js
+../../../src/wobkot/misc.js
+../../../src/wobkot/thread.js
+../../../src/wobkot/userland.js
+../../../src/wobkot/worker.js
 ../../../src/slopkit-afterglow/afterglow.js
 ../../../src/slopkit-afterglow/core.js
 ../../../src/slopkit-afterglow/int64.js

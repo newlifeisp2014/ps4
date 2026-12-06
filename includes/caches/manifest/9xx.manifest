@@ -1,6 +1,6 @@
 CACHE MANIFEST
-# v2.6
-# Generated on 2026-12-02-r3
+# v2.7
+# Generated on 2026-12-06
 
 CACHE:
 ../../../
@@ -31,10 +31,9 @@ CACHE:
 ../../../includes/js/languages/ru.js
 ../../../includes/js/languages/es.js
 ../../../includes/js/languages/pt-br.js
-../../../includes/assets/icons/webkitty.svg
+../../../includes/assets/icons/newlife-electronics.png
+../../../includes/assets/icons/newlife-icon.png
 ../../../includes/assets/icons/favicon.ico
-../../../includes/assets/icons/newlife-electronics-emblem.png
-../../../includes/assets/icons/newlife-electronics-logo.png
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin
 ../../../includes/payloads/Bins/np-fake-signin-ps4.elf
@@ -134,6 +133,7 @@ CACHE:
 ../../../src/cssfontface/ps4/kernel.js
 ../../../src/cssfontface/ps4/userland.js
 ../../../src/wobkot/ps4/impl.js
+../../../src/wobkot/ps4/afterglow.js
 ../../../src/wobkot/kernel.js
 ../../../src/wobkot/lapse.js
 ../../../src/wobkot/main.js
