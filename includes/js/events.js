@@ -126,7 +126,7 @@ ui.stopAutoJbBtn.addEventListener('click', function () {
     toggleVisibility(ui.stopAutoJbBtn.id);
     var currentTheme = storage.getString('theme', 'index');
     if (currentTheme === 'compact') {
-        ui.clickToStartText.textContent = getChainLabel(user.exploitChain);
+        ui.clickToStartText.textContent = getChainLabel(user.exploitChain) || '';
     } else {
         ui.clickToStartText.textContent = (window.lang && window.lang.clickToStart) || 'Click to Start';
     }

@@ -60,11 +60,9 @@ input[type="radio"] {
 #exploitContainer {
     display: flex;
     flex-direction: column;    /* Stack vertically on mobile first */
-    flex: 1 1 auto !important;
-    min-height: 0 !important;
     width: 100% !important;
-    height: auto !important;
-    padding: 12px 16px 16px !important;
+    height: 100vh !important;
+    padding: 16px !important;  /* Uniform balanced spacing around the whole layout screen */
     box-sizing: border-box !important;
 }
 
@@ -465,6 +463,10 @@ html {
 /* Custom value */
 .max-h-\[calc\(100vh-250px\)\] {
     max-height: calc(100vh - 250px);
+}
+
+.max-h-\[90vh\] {
+    max-height: 90vh;
 }
 
 /* Custom value */
@@ -869,9 +871,7 @@ button {
 }
 
 #listfw p {
-    padding: 4px 6px;
-    margin: 3px;
-    border-radius: 8px;
+    padding: 1px 5px;
 }
 
 #default-tab {
@@ -884,335 +884,11 @@ button {
 }
 
 #initial-screen header {
-    gap: 10px;
-    left: 50%;
-    top: 16px;
-    -webkit-transform: translateX(-50%);
-    transform: translateX(-50%);
-    max-width: 1120px;
-    width: calc(100% - 32px);
-    padding: 8px 14px;
-    border-radius: 14px;
+    gap: 5px;
+    max-width: 96%;
+    width: 100%;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-}
-
-#initial-screen header > * {
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-}
-
-.header-actions-group {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.brand-header-badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 5px 12px;
-    border-radius: 9999px;
-}
-
-.brand-header-icon {
-    width: 28px;
-    height: 28px;
-    border-radius: 7px;
-    margin: 0 10px 0 0 !important;
-    display: block;
-}
-
-html[dir="rtl"] .brand-header-icon {
-    margin: 0 0 0 10px !important;
-}
-
-.brand-header-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.15;
-}
-
-.brand-header-title {
-    font-size: 0.85rem;
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    white-space: nowrap;
-}
-
-.brand-header-sub {
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-}
-
-.hero-console-deck {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    max-width: 660px;
-    padding: 20px 26px;
-    border-radius: 22px;
-    box-sizing: border-box;
-}
-
-.brand-banner-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    max-width: 460px;
-    padding: 12px 18px;
-    border-radius: 16px;
-    margin-top: 0;
-    margin-bottom: 16px;
-}
-
-.hero-kicker {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    padding: 3px 10px;
-    border-radius: 9999px;
-    margin-bottom: 8px;
-    text-align: center;
-}
-
-.brand-banner-img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 138px;
-    object-fit: contain;
-}
-
-#ps-logo-container {
-    display: flex !important;
-    flex-direction: row !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 14px 28px !important;
-    border-radius: 18px !important;
-    gap: 14px;
-}
-
-#ps-logo {
-    width: 3.75rem !important;
-    height: 3.75rem !important;
-    margin: 0 !important;
-}
-
-.launch-core-meta {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    text-align: start;
-}
-
-.launch-core-brand {
-    font-size: 1rem;
-    font-weight: 800;
-    letter-spacing: 0.06em;
-}
-
-.launch-core-sub {
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-}
-
-.exploit-brand-bar {
-    flex: 0 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin: 12px 16px 0;
-    padding: 8px 16px;
-    border-radius: 14px;
-    gap: 12px;
-}
-
-.exploit-brand-left {
-    display: flex;
-    align-items: center;
-}
-
-.exploit-brand-banner {
-    display: block;
-    height: 46px;
-    width: auto;
-    border-radius: 8px;
-}
-
-.exploit-brand-pill {
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    padding: 5px 12px;
-    border-radius: 9999px;
-    white-space: nowrap;
-}
-
-@media (max-width: 640px) {
-    .exploit-brand-meta {
-        display: none;
-    }
-    .exploit-brand-bar {
-        justify-content: center;
-    }
-}
-
-.status-pill {
-    padding: 6px 18px;
-    border-radius: 12px;
-    margin: 10px 0 12px;
-    width: 100%;
-    max-width: 460px;
-}
-
-.status-pill #PS4FW {
-    margin-top: 0 !important;
-    font-size: 0.95rem;
-    font-weight: 600;
-}
-
-.status-pill #exploitChainLabel {
-    margin-bottom: 0 !important;
-    font-size: 0.88rem;
-}
-
-#choosejb-initial {
-    border-radius: 16px;
-    padding: 14px 22px;
-    width: 100%;
-    max-width: 460px;
-}
-
-.scroll-cue-btn {
-    bottom: 14px !important;
-    width: 40px;
-    height: 40px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 9999px;
-}
-
-.payloads-title-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 10px;
-}
-
-.payloads-title-row #payloads-section-title {
-    margin-bottom: 0 !important;
-}
-
-.panel-brand-chip {
-    display: inline-flex;
-    align-items: center;
-    padding: 4px 10px;
-    border-radius: 9999px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-}
-
-.panel-brand-chip img {
-    width: 18px;
-    height: 18px;
-    border-radius: 4px;
-    margin: 0 6px 0 0 !important;
-    display: block;
-}
-
-html[dir="rtl"] .panel-brand-chip img {
-    margin: 0 0 0 6px !important;
-}
-
-.about-brand-banner {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 12px;
-    padding: 10px 14px;
-    margin-bottom: 14px;
-}
-
-.about-brand-banner img {
-    display: block;
-    width: 100%;
-    max-width: 240px;
-    height: auto;
-}
-
-#initial-screen {
-    padding-top: 76px !important;
-    padding-bottom: 62px !important;
-}
-
-#exploit-status-panel,
-#payloadsSection,
-#about-popup,
-#settings-popup,
-#theme-popup,
-#choose-fanThreshold {
-    border-radius: 16px;
-}
-
-#about-popup,
-#settings-popup,
-#theme-popup {
-    max-height: 90vh;
-    overflow-y: auto;
-}
-
-@media (max-height: 700px) {
-    #initial-screen {
-        height: auto !important;
-        min-height: 100vh;
-    }
-}
-
-@media (max-height: 760px) {
-    .hero-console-deck {
-        padding: 14px 20px;
-    }
-    .brand-banner-card {
-        max-width: 380px;
-        padding: 8px 14px;
-        margin-bottom: 10px;
-    }
-    .brand-banner-img {
-        max-height: 112px;
-    }
-    #ps-logo-container {
-        padding: 10px 22px !important;
-    }
-    #ps-logo {
-        width: 3rem !important;
-        height: 3rem !important;
-    }
-    #choosejb-initial {
-        padding: 10px 16px;
-    }
-}
-
-@media (max-width: 560px) {
-    .brand-header-text {
-        display: none;
-    }
-    .panel-brand-chip {
-        display: none;
-    }
-    .hero-console-deck {
-        padding: 14px 14px;
-    }
 }
 
 #defaultTempDiv {
@@ -1263,4 +939,80 @@ html[dir="rtl"] #autoJbTimer {
     align-self: center;
     margin: 0 8px;
     white-space: nowrap;
+}
+
+#brand-banner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0.65rem;
+    z-index: 5;
+}
+
+#brand-logo {
+    width: 285px;
+    max-width: 85vw;
+    height: auto;
+    border-radius: 14px;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    display: block;
+}
+
+#scrollDown {
+    bottom: 0.65rem;
+}
+
+@media (max-height: 820px) {
+    #initial-screen {
+        padding-bottom: 2.5rem;
+    }
+
+    #brand-logo {
+        width: 250px;
+    }
+
+    #ps-logo-container {
+        padding: 1rem;
+    }
+
+    #ps-logo {
+        width: 6.25rem;
+        height: 6.25rem;
+    }
+
+    #choosejb-initial {
+        padding: 0.85rem 1.5rem;
+    }
+}
+
+.brand-logo-local {
+    height: 44px;
+    width: auto;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    display: block;
+}
+
+.brand-logo-popup {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    display: block;
+    margin-top: 6px;
+}
+
+@media (max-width: 640px) {
+    #initial-screen {
+        padding-top: 4.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    #brand-logo {
+        width: 250px;
+    }
 }

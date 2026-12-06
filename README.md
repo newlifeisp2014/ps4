@@ -2,11 +2,9 @@
 
 # NEWLIFE ELECTRONICS
 
-<img src="includes/assets/icons/newlife-electronics.png" width="420" alt="NEWLIFE ELECTRONICS Logo">
+<img src="includes/assets/icons/newlife-electronics.jpg" width="420" alt="NEWLIFE ELECTRONICS Logo">
 
 **A modular collection of WebKit-based exploit chains for the PlayStation 4.**
-
-*(NEWLIFE ELECTRONICS Edition)*
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
@@ -62,11 +60,8 @@ This table indicates firmware versions for which the *current version* of this r
 
 ## Deployment & Hosting
 
-### Option 1: Access via Remote Host
-Open the PS4 web browser and navigate directly to your hosted **NEWLIFE ELECTRONICS** URL over `http://`.
-
-### Option 2: Local Hosting (PC / PS4 Server)
-1. Clone or copy the **NEWLIFE ELECTRONICS** directory to your host machine.
+### Local Hosting (PC / PS4 Server)
+1. Clone or copy this repository to your server directory.
 2. Serve the directory using any standard Web server (e.g., Nginx, Apache, Python HTTP server, or **[PS4-Websrv](https://github.com/ArabPixel/ps4-websrv)**).
 3. Open the browser on your PS4, that's it!
 
@@ -77,11 +72,76 @@ Open the PS4 web browser and navigate directly to your hosted **NEWLIFE ELECTRON
 
 ---
 
-## Preview
+## Screenshots
 
-<div align="center">
-  <img src="includes/assets/icons/newlife-electronics.png" width="480" alt="NEWLIFE ELECTRONICS Banner">
-</div>
+<details>
+<summary><b>📸 Click here to view Screenshots & Previews</b></summary>
+<br>
+
+<table align="center" style="border: none;">
+  <tr>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/default-layout-1.png" width="350" alt="Default Layout: Initial Screen">
+      <br>
+      <b>Default Layout: Initial Screen</b>
+    </td>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/default-layout-2.png" width="350" alt="Default Layout: Exploit Screen">
+      <br>
+      <b>Default Layout: Exploit Screen</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/compact-layout.png" width="350" alt="Compact Layout (Combined)">
+      <br>
+      <b>Compact Layout (Combined)</b>
+    </td>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/compact-layout-vibrant.png" width="350" alt="Compact Layout (Combined, Vibrant)">
+      <br>
+      <b>Compact Layout (Vibrant)</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/settings-vibrant.png" width="350" alt="Settings">
+      <br>
+      <b>Settings</b>
+    </td>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/about-vibrant.png" width="350" alt="About">
+      <br>
+      <b>About</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/customization-vibrant.png" width="350" alt="Customization">
+      <br>
+      <b>Customization</b>
+    </td>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/about-catppuccino.png" width="350" alt="About Catppuccino">
+      <br>
+      <b>About Catppuccino</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/catppuccino-layout-1.png" width="350" alt="Catppuccino">
+      <br>
+      <b>Catppuccino: Initial Screen</b>
+    </td>
+    <td align="center" style="border: none;">
+      <img src="includes/assets/showcase/catppuccino-layout-2.png" width="350" alt="Catppuccino">
+      <br>
+      <b>Catppuccino: Exploit Screen</b>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
@@ -90,7 +150,6 @@ Open the PS4 web browser and navigate directly to your hosted **NEWLIFE ELECTRON
 You can contribute to NEWLIFE ELECTRONICS by:
 - Creating pull requests for new translations in the [`languages` folder](includes/js/languages).
 - Modifying, updating, or implementing new host features.
-- Reporting bugs or suggesting enhancements.
 - In case your PR has edits inside `jailbreak.js` file, do not forget to generate `jailbreak-legacy.js` by typing
 ```
 npm install # in case you didn't install them already.
@@ -115,7 +174,6 @@ AGPL-3.0-or-later (see [LICENSE](LICENSE)). Part of this repo belongs to the gro
 - **Egycnq:** Porting Netctrl to slopkit.
 - **Feyzee61:** For the PSFree lapse bundle (single file) and 6.7x exploit implementations.
 - **Fire30:** For Bad Hoist userland exploit.
-- **NEWLIFE ELECTRONICS:** Brand identity and interface redesign.
 - **Jordy and Sonic-Iso:** Original Slopkit project.
 - **Nathan Fargo and ufm42:** For CSSFontFace userland exploit.
 - **Payload developers:** For their payloads.

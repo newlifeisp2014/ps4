@@ -5,62 +5,6 @@ body{
 
 #initial-screen.compact{
     background-color: #231540 !important;
-    border: 1px solid rgba(167, 139, 250, 0.25);
-    border-radius: 14px;
-}
-
-#initial-screen header,
-.exploit-brand-bar {
-    background-color: rgba(35, 21, 64, 0.88);
-    border: 1px solid rgba(167, 139, 250, 0.28);
-}
-
-.hero-console-deck {
-    background-color: rgba(35, 21, 64, 0.88);
-    border: 1px solid rgba(167, 139, 250, 0.32);
-    border-top: 3px solid #f72585;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
-}
-
-.hero-kicker,
-.exploit-brand-pill {
-    color: #f9a8d4;
-    background-color: rgba(247, 37, 133, 0.16);
-    border: 1px solid rgba(247, 37, 133, 0.35);
-}
-
-.launch-core-brand {
-    color: #ffffff;
-}
-
-.launch-core-sub,
-.brand-header-sub {
-    color: #f9a8d4;
-}
-
-.brand-header-badge,
-.panel-brand-chip {
-    background-color: rgba(124, 58, 237, 0.24);
-    border: 1px solid rgba(167, 139, 250, 0.4);
-    color: #ede9fe;
-}
-
-.brand-banner-card,
-.about-brand-banner {
-    background-color: #081120;
-    border: 1px solid rgba(167, 139, 250, 0.45);
-    box-shadow: 0 0 28px rgba(124, 58, 237, 0.28);
-}
-
-.status-pill {
-    background-color: rgba(35, 21, 64, 0.85);
-    border: 1px solid rgba(167, 139, 250, 0.25);
-}
-
-.scroll-cue-btn {
-    background-color: #231540;
-    border: 1px solid rgba(167, 139, 250, 0.35);
-    color: #f72585 !important;
 }
 
 #ps-logo {

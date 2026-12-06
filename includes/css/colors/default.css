@@ -1,132 +1,10 @@
 #ps-logo {
-    fill: #22d3ee !important;
+    fill: #3b82f6 !important;
 }
 
-#ps-logo-container {
-    background: -webkit-linear-gradient(135deg, rgba(6, 182, 212, 0.16), rgba(37, 99, 235, 0.2));
-    background: linear-gradient(135deg, rgba(6, 182, 212, 0.16), rgba(37, 99, 235, 0.2));
-    border: 2px solid rgba(34, 211, 238, 0.55);
-    box-shadow: 0 0 32px rgba(6, 182, 212, 0.28), inset 0 0 18px rgba(34, 211, 238, 0.12);
-}
-
-#ps-logo-container:hover {
-    border-color: #22d3ee;
-    box-shadow: 0 0 44px rgba(34, 211, 238, 0.45), inset 0 0 24px rgba(34, 211, 238, 0.2);
-}
-
-body {
-    background-color: #050a14;
-    background-image:
-        radial-gradient(circle at 50% 0%, rgba(6, 182, 212, 0.2) 0%, transparent 52%),
-        linear-gradient(rgba(34, 211, 238, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(34, 211, 238, 0.04) 1px, transparent 1px);
-    background-size: 100% 100%, 38px 38px, 38px 38px;
-}
-
-#initial-screen header,
-.exploit-brand-bar {
-    background-color: rgba(11, 21, 40, 0.92);
-    border: 1px solid rgba(34, 211, 238, 0.26);
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
-}
 
 #initial-screen.compact{
-    background-color: #0b1528 !important;
-    border: 1px solid rgba(34, 211, 238, 0.3);
-    border-radius: 14px;
-}
-
-.hero-console-deck {
-    background-color: rgba(11, 21, 40, 0.9);
-    border: 1px solid rgba(34, 211, 238, 0.28);
-    border-top: 3px solid #06b6d4;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 38px rgba(6, 182, 212, 0.12);
-}
-
-.hero-kicker,
-.exploit-brand-pill {
-    color: #22d3ee;
-    background-color: rgba(6, 182, 212, 0.12);
-    border: 1px solid rgba(34, 211, 238, 0.3);
-}
-
-.launch-core-brand {
-    color: #f8fafc;
-}
-
-.launch-core-sub {
-    color: #22d3ee;
-}
-
-.brand-header-badge,
-.panel-brand-chip {
-    background-color: rgba(6, 182, 212, 0.12);
-    border: 1px solid rgba(34, 211, 238, 0.34);
-    color: #e0f2fe;
-}
-
-.brand-header-sub {
-    color: #22d3ee;
-}
-
-.brand-banner-card,
-.about-brand-banner {
-    background-color: #081120;
-    border: 1px solid rgba(34, 211, 238, 0.35);
-    box-shadow: 0 0 32px rgba(6, 182, 212, 0.18);
-}
-
-.status-pill {
-    background-color: rgba(8, 17, 32, 0.85);
-    border: 1px solid rgba(34, 211, 238, 0.24);
-}
-
-#choosejb-initial {
-    background-color: rgba(8, 17, 32, 0.85) !important;
-    border: 1px solid rgba(34, 211, 238, 0.22);
-}
-
-#exploit-status-panel,
-#payloadsSection,
-#about-popup,
-#settings-popup,
-#theme-popup,
-#choose-fanThreshold {
-    border: 1px solid rgba(34, 211, 238, 0.24);
-    border-top: 3px solid #06b6d4;
-    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.55);
-}
-
-#DebugConsole {
-    background-color: #040812 !important;
-    border: 1px solid rgba(34, 211, 238, 0.22);
-}
-
-.payload-card .bg-gray-800 {
-    border-color: rgba(34, 211, 238, 0.2);
-    border-left: 3px solid #06b6d4;
-}
-
-html[dir="rtl"] .payload-card .bg-gray-800 {
-    border-left: 1px solid rgba(34, 211, 238, 0.2);
-    border-right: 3px solid #06b6d4;
-}
-
-.payload-card:hover .bg-gray-800 {
-    border-color: rgba(34, 211, 238, 0.65);
-    box-shadow: 0 0 18px rgba(6, 182, 212, 0.16);
-}
-
-.scroll-cue-btn {
-    background-color: #0b1528;
-    border: 1px solid rgba(34, 211, 238, 0.35);
-    color: #22d3ee !important;
-    box-shadow: 0 0 18px rgba(6, 182, 212, 0.2);
-}
-
-.scroll-cue-btn:hover {
-    background-color: #13233e;
-    border-color: #22d3ee;
+    background-color: #1f2937 !important;
 }
 
 input[type="radio"]:checked {
@@ -182,19 +60,19 @@ input[type="radio"]:checked {
 
 /* Background Colors */
 .bg-gray-900 {
-    background-color: transparent;
+    background-color: #111827;
 }
 
 .bg-gray-800 {
-    background-color: #0b1528;
+    background-color: #1f2937;
 }
 
 .bg-gray-700 {
-    background-color: #162440;
+    background-color: #374151;
 }
 
 .bg-gray-700\/60 {
-    background-color: rgba(22, 36, 64, 0.72);
+    background-color: rgba(55, 65, 81, 0.6);
 }
 
 /* 60% opacity */
@@ -222,9 +100,7 @@ input[type="radio"]:checked {
 }
 /* 20% opacity */
 .bg-blue-600 {
-    background-color: #0284c7;
-    background-image: -webkit-linear-gradient(135deg, #0284c7, #2563eb);
-    background-image: linear-gradient(135deg, #0284c7, #2563eb);
+    background-color: #2563eb;
 }
 
 .bg-red-600 {
@@ -323,7 +199,7 @@ input[type="radio"]:checked {
 
 /* Hover States */
 .hover\:bg-gray-700:hover {
-    background-color: #162440;
+    background-color: #374151;
 }
 
 .hover\:text-white:hover {
@@ -335,9 +211,7 @@ input[type="radio"]:checked {
 }
 
 .hover\:bg-blue-700:hover {
-    background-color: #0369a1;
-    background-image: -webkit-linear-gradient(135deg, #0369a1, #1d4ed8);
-    background-image: linear-gradient(135deg, #0369a1, #1d4ed8);
+    background-color: #1d4ed8;
 }
 
 .hover\:text-gray-600:hover {

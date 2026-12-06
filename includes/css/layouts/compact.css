@@ -613,6 +613,10 @@ html {
     max-height: calc(100vh - 250px);
 }
 
+.max-h-\[90vh\] {
+    max-height: 90vh;
+}
+
 /* Custom value */
 .h-screen {
     height: 100vh;
@@ -984,6 +988,11 @@ html {
         height: 100% !important;
         margin: 0 !important;     /* Ensure zero off-center displacement */
     }
+
+    #local-brand-banner {
+        display: flex !important;
+        margin-bottom: 0.5rem;
+    }
 }
 
 /* 3. Desktop configuration (Screens 768px and up) */
@@ -1115,9 +1124,7 @@ button {
 }
 
 #listfw p {
-    padding: 4px 6px;
-    margin: 3px;
-    border-radius: 8px;
+    padding: 1px 5px;
 }
 
 #default-tab {
@@ -1130,159 +1137,12 @@ button {
 }
 
 #initial-screen header {
-    gap: 8px;
+    gap: 5px;
     position: initial !important;
-    align-items: center;
-    padding: 4px 10px;
-    border-radius: 12px;
-}
-
-#initial-screen header > * {
-    margin-left: 0 !important;
-    margin-right: 0 !important;
 }
 
 #initial-screen header div {
     display: flex;
-    align-items: center;
-}
-
-.header-actions-group {
-    gap: 6px;
-}
-
-.brand-header-badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 4px 10px;
-    border-radius: 9999px;
-}
-
-.brand-header-icon {
-    width: 22px;
-    height: 22px;
-    border-radius: 5px;
-    margin: 0 7px 0 0 !important;
-    display: block;
-}
-
-html[dir="rtl"] .brand-header-icon {
-    margin: 0 0 0 7px !important;
-}
-
-.brand-header-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.15;
-}
-
-.brand-header-title {
-    font-size: 0.8rem;
-    font-weight: 800;
-    letter-spacing: 0.06em;
-    white-space: nowrap;
-}
-
-.brand-header-sub {
-    display: none;
-}
-
-.hero-console-deck {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    gap: 12px;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    padding: 0 !important;
-    margin: 0 !important;
-    width: auto !important;
-    max-width: none !important;
-}
-
-#exploit-brand-bar,
-.hero-kicker,
-.launch-core-meta {
-    display: none !important;
-}
-
-.payloads-title-row {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 10px;
-}
-
-.payloads-title-row #payloads-section-title {
-    margin-bottom: 0 !important;
-}
-
-.panel-brand-chip {
-    display: inline-flex;
-    align-items: center;
-    padding: 4px 10px;
-    border-radius: 9999px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-}
-
-.panel-brand-chip img {
-    width: 18px;
-    height: 18px;
-    border-radius: 4px;
-    margin: 0 6px 0 0 !important;
-    display: block;
-}
-
-html[dir="rtl"] .panel-brand-chip img {
-    margin: 0 0 0 6px !important;
-}
-
-.about-brand-banner {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 12px;
-    padding: 10px 14px;
-    margin-bottom: 14px;
-}
-
-.about-brand-banner img {
-    display: block;
-    width: 100%;
-    max-width: 240px;
-    height: auto;
-}
-
-.status-pill {
-    padding: 4px 12px;
-    border-radius: 10px;
-}
-
-#exploit-status-panel,
-#payloadsSection,
-#about-popup,
-#settings-popup,
-#theme-popup,
-#choose-fanThreshold {
-    border-radius: 16px;
-}
-
-#about-popup,
-#settings-popup,
-#theme-popup {
-    max-height: 90vh;
-    overflow-y: auto;
-}
-
-@media (max-width: 900px) {
-    .brand-header-text,
-    .panel-brand-chip {
-        display: none;
-    }
 }
 
 #header2 button{
@@ -1335,9 +1195,8 @@ html, body {
     margin-bottom: 8px !important;
 }
 
-#initial-screen #pslogo,
-#initial-screen #brand-banner-card{
-    display: none !important;
+#initial-screen #pslogo{
+    display: none;
 }
 
 /* Hide clutter elements that break a unified page concept */
@@ -1408,9 +1267,50 @@ html, body {
 }
 
 #click-to-start-text{
-    width: 20%;
+    width: auto;
     text-align: center;
     margin: 0;
+}
+
+#click-to-start-text:empty {
+    display: none;
+}
+
+#brand-banner-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 8px !important;
+    flex-shrink: 0;
+}
+
+#brand-logo {
+    height: 42px !important;
+    width: auto !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    display: block;
+}
+
+.brand-logo-local {
+    height: 42px;
+    width: auto;
+    max-width: 100%;
+    border-radius: 8px;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    display: block;
+}
+
+.brand-logo-popup {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 1px solid rgba(59, 130, 246, 0.35);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    display: block;
+    margin-top: 6px;
 }
 
 #autoJbTimer {

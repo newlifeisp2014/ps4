@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# v2.7
+# v5
 # Generated on 2026-12-06
 
 CACHE:
@@ -31,8 +31,7 @@ CACHE:
 ../../../includes/js/languages/ru.js
 ../../../includes/js/languages/es.js
 ../../../includes/js/languages/pt-br.js
-../../../includes/assets/icons/newlife-electronics.png
-../../../includes/assets/icons/newlife-icon.png
+../../../includes/assets/icons/newlife-electronics.jpg
 ../../../includes/assets/icons/favicon.ico
 ../../../includes/js/deliverPayload.js
 ../../../includes/payloads/Bins/WebRTE.bin

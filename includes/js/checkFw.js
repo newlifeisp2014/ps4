@@ -42,11 +42,7 @@ function CheckFW() {
 
             if (isHttps()) {
                 if (ui.secondHostBtn && ui.secondHostBtn[0]) {
-                    ui.secondHostBtn[0].href = 'http://' + window.location.host + window.location.pathname;
                     toggleVisibility(ui.secondHostBtn[0].id, 1);
-                }
-                if (ui.secondHostBtn && ui.secondHostBtn[1]) {
-                    ui.secondHostBtn[1].href = 'http://' + window.location.host + window.location.pathname;
                 }
                 try {
                     terminateCache(); // Dont cache in case no webkit and is https
@@ -69,6 +65,7 @@ function CheckFW() {
                 if (ui.payloadsSection) ui.payloadsSection.style.margin = 'auto';
                 var header2 = document.getElementById('header2');
                 if (header2) toggleVisibility(header2.id, 1);
+                toggleVisibility('local-brand-banner', 1);
             }
 
             for (var j = 0; j < elementsToHide.length; j++) {
@@ -139,6 +136,7 @@ function CheckFW() {
                     buttons[b].classList.add('border', 'border-white/20', 'rounded-xl');
                 }
             }
+            toggleVisibility('local-brand-banner', 1);
 
             if (!devMode) {
                 for (var k = 0; k < elementsToHide.length; k++) {
